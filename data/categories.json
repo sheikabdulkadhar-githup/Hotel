@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Burger",
+    "icon": "images/categories/c1.png"
+  },
+  {
+    "id": 2,
+    "name": "Dosai",
+    "icon": "images/categories/c2.png"
+  },
+  {
+    "id": 3,
+    "name": "Sandwich",
+    "icon": "images/categories/c3.png"
+  },
+  {
+    "id": 4,
+    "name": "Idly",
+    "icon": "images/categories/c4.png"
+  },
+  {
+    "id": 5,
+    "name": "Parotta",
+    "icon": "images/categories/c5.png"
+  },
+  {
+    "id": 6,
+    "name": "Nuggets",
+    "icon": "images/categories/c6.png"
+  },
+  {
+    "id": 7,
+    "name": "Drinks",
+    "icon": "images/categories/c7.png"
+  },
+  {
+    "id": 8,
+    "name": "Briyani",
+    "icon": "images/categories/c8.png"
+  }
+]

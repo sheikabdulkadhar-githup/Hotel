@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "1052507099526",
+    "project_id": "newpractice-de4a3",
+    "storage_bucket": "newpractice-de4a3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1052507099526:android:8fe943b3015764a9e4dc07",
+        "android_client_info": {
+          "package_name": "com.example.newpract"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1052507099526-129df8b09o1ftrb077vg4lanpn28bln2.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.newpract",
+            "certificate_hash": "15ef240b90903b450486172e99c6f8947fbc668e"
+          }
+        },
+        {
+          "client_id": "1052507099526-fj7s41i46ntreb32g06erdrgjt3n1vl2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1cFsROvi-sYjGtwyOg6s4csRmZFb7erM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1052507099526-fj7s41i46ntreb32g06erdrgjt3n1vl2.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

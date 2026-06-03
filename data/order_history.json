@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "hotelName": "KFC",
+    "hotelAddress": "Pudukkottai Okkur",
+    "estimatedDelivery": "28 mins",
+    "itemName": "Burger",
+    "itemImage": "images/orderlist/pic1.png",
+    "itemPrice": 160,
+    "deliveryFee": 25,
+    "gst": 12,
+    "total": 197
+  }
+]

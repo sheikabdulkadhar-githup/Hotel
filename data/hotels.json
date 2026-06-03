@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "name": "Anjappar Chetinadu",
+    "image": "images/hotels/h2.png",
+    "deliveryTime": "10-25 min",
+    "distance": "0.5 miles",
+    "rating": 4.0,
+    "ratingCount": 120
+  },
+  {
+    "id": 2,
+    "name": "Saravana Bhavan",
+    "image": "images/hotels/h3.png",
+    "deliveryTime": "10-15 min",
+    "distance": "0.3 miles",
+    "rating": 3.9,
+    "ratingCount": 85
+  },
+  {
+    "id": 3,
+    "name": "Real Arabian",
+    "image": "images/hotels/h4.png",
+    "deliveryTime": "10-20 min",
+    "distance": "0.4 miles",
+    "rating": 3.9,
+    "ratingCount": 95
+  },
+  {
+    "id": 4,
+    "name": "Zaitoon",
+    "image": "images/hotels/h5.png",
+    "deliveryTime": "8-15 min",
+    "distance": "0.2 miles",
+    "rating": 4.1,
+    "ratingCount": 78
+  },
+  {
+    "id": 5,
+    "name": "KFC",
+    "image": "images/hotels/h6.png",
+    "deliveryTime": "15-30 min",
+    "distance": "0.4 miles",
+    "rating": 4.0,
+    "ratingCount": 200
+  },
+  {
+    "id": 6,
+    "name": "Ammikal",
+    "image": "images/hotels/h7.png",
+    "deliveryTime": "13-25 min",
+    "distance": "0.6 miles",
+    "rating": 4.2,
+    "ratingCount": 150
+  },
+  {
+    "id": 7,
+    "name": "Parveen",
+    "image": "images/hotels/h8.png",
+    "deliveryTime": "12-20 min",
+    "distance": "0.3 miles",
+    "rating": 3.9,
+    "ratingCount": 65
+  },
+  {
+    "id": 8,
+    "name": "Thoppi Vazpa",
+    "image": "images/hotels/h9.png",
+    "deliveryTime": "10-30 min",
+    "distance": "0.7 miles",
+    "rating": 4.0,
+    "ratingCount": 110
+  }
+]

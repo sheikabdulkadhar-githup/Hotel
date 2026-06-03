@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "hotelId": 1,
+    "name": "Noodles",
+    "price": 250,
+    "rating": 4.2,
+    "image": "images/orderlist/pic4.png",
+    "description": "Hygienic and Organic preferred to make foods"
+  },
+  {
+    "id": 2,
+    "hotelId": 1,
+    "name": "Burger",
+    "price": 160,
+    "rating": 3.8,
+    "image": "images/orderlist/pic1.png",
+    "description": "Hygienic and Organic preferred to make foods"
+  },
+  {
+    "id": 3,
+    "hotelId": 1,
+    "name": "Pasta",
+    "price": 230,
+    "rating": 3.5,
+    "image": "images/orderlist/pic6.png",
+    "description": "Hygienic and Organic preferred to make foods"
+  },
+  {
+    "id": 4,
+    "hotelId": 1,
+    "name": "Sandwich",
+    "price": 180,
+    "rating": 3.9,
+    "image": "images/orderlist/pic2.png",
+    "description": "Hygienic and Organic preferred to make foods"
+  },
+  {
+    "id": 5,
+    "hotelId": 1,
+    "name": "Pizza",
+    "price": 350,
+    "rating": 4.3,
+    "image": "images/orderlist/pic5.png",
+    "description": "Hygienic and Organic preferred to make foods"
+  },
+  {
+    "id": 6,
+    "hotelId": 1,
+    "name": "Shawarma",
+    "price": 190,
+    "rating": 3.8,
+    "image": "images/orderlist/pic3.png",
+    "description": "Hygienic and Organic preferred to make foods"
+  }
+]

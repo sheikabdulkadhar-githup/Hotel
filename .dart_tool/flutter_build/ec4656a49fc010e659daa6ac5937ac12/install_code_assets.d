@@ -1,0 +1,1 @@
+ W:\\Flutter\\foodies\\.dart_tool\\flutter_build\\ec4656a49fc010e659daa6ac5937ac12\\native_assets.json: 

@@ -1,0 +1,36 @@
+{
+  "greetings": [
+    {
+      "keywords": ["hello", "hi", "hey"],
+      "response": "Hi there! How can I help you today?"
+    }
+  ],
+  "order_status": [
+    {
+      "keywords": ["where is my order", "order status", "where is my order"],
+      "response": "You Order is Coming on the Way."
+    },
+    {
+      "keywords": ["when my order come", "delivery time", "arrive"],
+      "response": "Your order is arrive in ${DateTime.now().hour}:${DateTime.now().minute+10}"
+    },
+    {
+      "keywords": ["late", "delay"],
+      "response": "Sorry for the late Please wait a few minutes"
+    }
+  ],
+  "default": [
+    {
+      "keywords": ["okay", "ok"],
+      "response": "Thank you..."
+    },
+    {
+      "keywords": ["fast", "quick"],
+      "response": "Sorry for the late Please wait a few minutes"
+    },
+    {
+      "keywords": ["default"],
+      "response": "sorry i can't understand . what you stold you"
+    }
+  ]
+}
